@@ -1,0 +1,24 @@
+# Example YOLO data configuration for future custom training.
+#
+# When you are ready to train a species-level classifier, update the
+# `train`, `val`, and `names` fields below and call the
+# `train_custom_species_model()` helper in `app/utils.py`.
+#
+# This file is not used by the current inference-only application.
+
+path: .
+train: images
+val: images
+
+names:
+  0: dog
+  1: cat
+  2: bird
+  3: horse
+  4: cow
+  5: sheep
+  6: elephant
+  7: bear
+  8: zebra
+  9: giraffe
+
